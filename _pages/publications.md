@@ -3,7 +3,8 @@ layout: page
 permalink: /publications/
 title: publications
 nav: true
-nav_order: 1
+nav_order: 2
+hide_header: true
 ---
 
 <div class="publications">

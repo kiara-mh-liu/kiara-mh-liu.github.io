@@ -2,9 +2,9 @@
 layout: page
 title: other projects
 permalink: /projects/
-description: unpublished projects and other work
 nav: true
-nav_order: 2
+nav_order: 3
+hide_header: true
 horizontal: false
 ---
 
