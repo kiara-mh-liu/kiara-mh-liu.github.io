@@ -4,7 +4,7 @@ title: webnovels
 description: exploring gendered characterization in Chinese webnovels
 img: assets/img/tka.jpeg
 importance: 1
-category: work
+category: published
 related_publications: true
 ---
 

@@ -1,11 +1,10 @@
 ---
 layout: page
-title: projects
+title: other projects
 permalink: /projects/
-description: things that I've worked on
+description: unpublished projects and other work
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 2
 horizontal: false
 ---
 
