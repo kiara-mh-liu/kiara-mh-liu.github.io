@@ -7,7 +7,7 @@ subtitle: they/she/她
 profile:
   align: right
   image: prof_pic_new.jpeg
-  image_circular: true # crops the image to make it circular
+  image_circular: false # crops the image to make it circular
   more_info: |
     ml2762[at]cornell.edu  
     [LinkedIn](https://www.linkedin.com/in/kiara-liu-827466155/)  
